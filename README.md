@@ -74,4 +74,4 @@ updated" date above.
 
 ## 11. Contact
 
-Questions? Contact us at **btrinteractive@gmail.com**
+Questions? Contact us at **hello@btrinteractive.de**
